@@ -1,5 +1,3 @@
-**This TODO list for Spain**
-
 Here's the main subjects things we discussed in emails. We probably can't do them all so we should concentrate on what is the highest priority for our work:
 
 1. Publishing our Musa data as Linked Data
@@ -7,7 +5,7 @@ Here's the main subjects things we discussed in emails. We probably can't do the
 3. Making Crop Ontology more semantically sound
 4. Publishing Collecting Missions as Linked Data
 
-***
+## Discussions
 
 I suggest that we take a fresh look at the CO identifiers and ponder a sensible URI protocol (designed with "best practices" in mind)
 
