@@ -1,4 +1,10 @@
-**This TODO list concentrates on work to improve the semantics of Crop Ontology**
+**This TODO list for Spain**
+
+Here's the main subjects things we discussed in emails:
+
+1. Publishing our Musa data as Linked Data
+2. Converting PGR Descriptors into RDF/SKOS
+3. Making Crop Ontology more semantically sound
 
 ***
 
