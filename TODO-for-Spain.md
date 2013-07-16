@@ -1,4 +1,4 @@
-1. I suggest that we take a fresh look at the CO identifiers and ponder a sensible URI protocol (designed with "best practices" in mind)
+**I suggest that we take a fresh look at the CO identifiers and ponder a sensible URI protocol (designed with "best practices" in mind)**
 
 Looking at http://www.cropontology.org/rdf/CO_322:0000007/
 
