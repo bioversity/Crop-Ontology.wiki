@@ -5,6 +5,7 @@ Here's the main subjects things we discussed in emails. We probably can't do the
 1. Publishing our Musa data as Linked Data
 2. Converting PGR Descriptors into RDF/SKOS
 3. Making Crop Ontology more semantically sound
+4. Publishing Collecting Missions as Linked Data
 
 ***
 
