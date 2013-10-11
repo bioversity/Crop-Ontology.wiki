@@ -1,8 +1,8 @@
-# Adding to the Crop Ontology the semantic sound relationships between concepts in the Simple Knowledge Organization Format (SKOS) 
+## Adding to the Crop Ontology the semantic sound relationships between concepts in the Simple Knowledge Organization Format (SKOS) 
 
-## Convert OBO to SKOS
+### Convert OBO to SKOS
 
-### from Simon Jupp 2007 : OBO to SKOS converter (protégé plugin)
+#### from Simon Jupp 2007 : OBO to SKOS converter (protégé plugin)
 Define matches between OBO classes and properties and SKOS ones.
 
 OBO -> SKOS
@@ -30,9 +30,9 @@ OBO has-participant -> sub property of skos:broader. Warning ! not sure I unders
 OBO has-agent-> sub property of skos:broader. Warning ! not sure I understand properly this OBO property use
 OBO instance-of -> sub property of skos:broader. Warning ! for me, should be rdf:type skos:Concept 
 
-### Comment : Initiative BioGateway : ONTO-PERL  a collection of PERL modules for dealing with OBO-formatted ontologies and including format conversion.
+#### Comment : Initiative BioGateway : ONTO-PERL  a collection of PERL modules for dealing with OBO-formatted ontologies and including format conversion.
 
-## Convert Trait Dictionary to SKOS 
+### Convert Trait Dictionary to SKOS 
 example of the Sorghum TD. 
 All the "?" have to be discussed to find the more convenient conversion.
 
@@ -71,12 +71,12 @@ For Categorical: Class 4 - value = meaning -> ?
 For Categorical: Class 5 - value = meaning -> ?
 
 
-##  Luca’s RDF file 
+###  Luca’s RDF file 
 All the TD fields have not been translated into RDF (name, description, no CO_id). The file is a mix between an RDF file and a SKOS file.
-### Syntaxic consistency check :
+#### Syntaxic consistency check :
 The file fails the W3C RDF validator test. The file consists only in triples. The serialization is undefined. 
 The use of the JENA library (java library) could help to solve these issues.
 
-### General comments on content : 
+#### General comments on content : 
 rdfs:subClassOf instead of skos:broader id RDF file.
 If not, skos:definition instead of rdf:comment and skos:prefLabel instead of rdfs:label
