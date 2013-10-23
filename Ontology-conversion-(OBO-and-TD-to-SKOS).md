@@ -80,3 +80,74 @@ The use of the JENA library (java library) could help to solve these issues.
 #### General comments on content : 
 rdfs:subClassOf instead of skos:broader id RDF file.
 If not, skos:definition instead of rdf:comment and skos:prefLabel instead of rdfs:label
+
+
+###Extract of SKOS file for Sorghum (N3 serialization)
+@prefix dc:      <http://purl.org/dc/elements/1.1/> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix co:      <http://www.cropontology.org/rdf/> .
+@prefix skosxl:  <http://www.w3.org/2008/05/skos-xl#> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix vs:      <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+
+_:b1  a       foaf:Person ;
+      foaf:name "Jayashree B" .
+
+<http://www.cropontology.org/rdf/CO_324:Plant%20morphology>
+      a       skos:Concept ;
+      rdfs:label "Plant morphology"@en ;
+      skos:inScheme co:sorghum ;
+      skosxl:prefLabel
+              [ a       skosxl:Label ;
+                skosxl:literalForm "Plant morphology"@en
+              ] .
+
+<http://www.cropontology.org/rdf/CO_324:0000002>
+      a       skos:Concept ;
+      rdfs:label "Flag leaf weight"@en ;
+      dc:creator _:b1 ;
+      skos:definition "Weight of the flag leaf (the one just below the panicle)." ;
+      skos:inScheme co:sorghum ;
+      skosxl:prefLabel
+              [ a       skosxl:Label ;
+                co:acronym
+                        [ a       skosxl:Label ;
+                          skosxl:literalForm "FLGWT"
+                        ] ;
+                skosxl:literalForm "Flag leaf weight"@en
+              ] .
+
+<http://www.cropontology.org/rdf/CO_324:0000003>
+      a       skos:Concept ;
+      rdfs:label "Rest of leaves weight"@en ;
+      dc:creator _:b1 ;
+      skos:definition "Total leaf weight minus flag leaf weight per pot." ;
+      skos:inScheme co:sorghum ;
+      skosxl:prefLabel
+              [ a       skosxl:Label ;
+                co:acronym
+                        [ a       skosxl:Label ;
+                          skosxl:literalForm "LFWT1"
+                        ] ;
+                skosxl:literalForm "Rest of leaves weight"@en
+              ] .
+
+[]    a       foaf:Organization ;
+      foaf:member _:b1 ;
+      foaf:name "ICRISAT" .
+
+co:acronym
+      rdfs:subPropertyOf skosxl:labelRelation .
+
+co:sorghum
+      a       skos:ConceptScheme ;
+      rdfs:label "sorghum" ;
+      skosxl:prefLabel
+              [ a       skosxl:Label ;
+                skosxl:literalForm "sorghum"@en
+              ] .
