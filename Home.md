@@ -1,4 +1,4 @@
-![Crop Ontology Curation Tool](https://raw.githubusercontent.com/gubi/Crop-Ontology/appengine_plus_dev/public/images/Crop_Ontology_logo.png)
+![Crop Ontology Curation Tool](https://raw.githubusercontent.com/bioversity/Crop-Ontology/appengine_plus_dev/public/images/Crop_Ontology_logo.png)
 
 <br />
 <br />
