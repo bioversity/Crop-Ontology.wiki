@@ -11,7 +11,7 @@ Both local and remote environments need the [App Engine Java SDK](https://cloud.
 > Please follow [this repository](https://github.com/gubi/Google-App-Engine-1.9.64-FIXES) for fixed version.<br />
 > The issue is also reported [here](https://issuetracker.google.com/112668024).<br />
 >
-> So, if you have Java v.8 please clone the fixed one instead:
+> So, if you have Java v.10 please clone the fixed one instead:
 > ``` shell
 > $ git clone https://github.com/gubi/Google-App-Engine-1.9.64-FIXES.git
 > ```
