@@ -6,7 +6,7 @@ Both local and remote environments need the [App Engine Java SDK](https://cloud.
 <br />
 
 > #### Note
-> The official `appengine-java-sdk-1.9.64` **has a bug** when it recognizes the java version > 6.<br />
+> The official `appengine-java-sdk-1.9.64` **has a bug** when it recognizes the java version >= 10.<br />
 > This produces a lot of errors during the execution and the app will not launch.<br />
 > Please follow [this repository](https://github.com/gubi/Google-App-Engine-1.9.64-FIXES) for fixed version.<br />
 > The issue is also reported [here](https://issuetracker.google.com/112668024).<br />
