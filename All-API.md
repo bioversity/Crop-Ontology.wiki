@@ -109,3 +109,10 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/curruser-ontologies<br />
 > Environment: JSON<br />
 > Type: `GET`
+
+### `default-list`
+> _Display all data related to a given `ontologyId`_<br />
+> 
+> URI: https://www.cropontology.org/default-list<br />
+> Environment: interactive JSON<br />
+> Type: `GET`
