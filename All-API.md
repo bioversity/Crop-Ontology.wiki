@@ -428,3 +428,17 @@ Following a complete list of the application routing:
 > Environment: feature|web page<br />
 > Type: `GET`|`POST`
 
+### `reset-password`
+> _GET: Display a page that allow current user to reset his password.<br />POST: Do the password reset_<br />
+>
+> URI: https://www.cropontology.org/reset-password<br />
+> Environment: web page|feature<br />
+> Type: `GET`|`POST`
+
+### `search`
+> _Perform a search with a given `q` string_<br />
+>
+> URI: https://www.cropontology.org/search<br />
+> Environment: JSON<br />
+> Type: `GET`
+
