@@ -470,3 +470,23 @@ Following a complete list of the application routing:
 > Environment: JSON<br />
 > Type: `GET`
 
+### `users_admin`
+> _GET: allow to manage admin users.<br />POST: Get all admin users_<br />
+>
+> URI: https://www.cropontology.org/users_admin<br />
+> Environment: web page|JSON<br />
+> Type: `GET`|`POST`
+
+### `users`
+> _Get all users_<br />
+>
+> URI: https://www.cropontology.org/users<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `users/([a-zA-Z0-9_]+)`
+> _Get data of a given user ID_<br />
+>
+> URI: https://www.cropontology.org/users/([a-zA-Z0-9_]+)<br />
+> Environment: JSON<br />
+> Type: `GET`
