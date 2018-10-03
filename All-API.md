@@ -27,7 +27,7 @@ Following a complete list of the application routing:
 > 
 > URI: https://www.cropontology.org/add-ontology<br />
 > Environment: web page<br />
-> Type: ``
+> Type: `GET`|`POST`
 
 ### `add-parent`
 > NOT AVAILABLE FOR THIS VERSION<br />
@@ -201,5 +201,19 @@ Following a complete list of the application routing:
 > _Display all attributes of a given `termId` in JSON+RDF schema_<br />
 > 
 > URI: https://www.cropontology.org/get-attributes/([^/]*)/jsonrdf<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-categories`
+> _List all categories_<br />
+> 
+> URI: https://www.cropontology.org/get-categories<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-children/(.*)`
+> _Get all children related to a given `termId_<br />
+> 
+> URI: https://www.cropontology.org/get-children/(.*)<br />
 > Environment: JSON<br />
 > Type: `GET`
