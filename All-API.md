@@ -87,3 +87,11 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/backup?kind= [`ontology`, `term`, etc...]<br />
 > Environment: interactive JSON<br />
 > Type: `GET`
+
+### `create-term`
+> _Index a given `jsonTerm` in the Datastore_<br />
+> 
+> URI: https://www.cropontology.org/create-term<br />
+> Environment: feature<br />
+> Type: `POST`<br />
+> Usage: internal
