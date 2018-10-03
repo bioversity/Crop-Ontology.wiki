@@ -1,3 +1,5 @@
+Following a complete list of the application routing:
+
 ### `activate_user`
 > _User activation link_<br />
 > _**Note: only admin can activate users**_<br />
