@@ -50,6 +50,13 @@ Following a complete list of the application routing:
 > Environment: web page<br />
 > Type: `GET`
 
+### `annotation-tool`
+> _Display a page with the Annotation Tool_<br />
+>
+> URI: https://www.cropontology.org/video-tutorials<br />
+> Environment: web page<br />
+> Type: `GET`
+
 ### `api`
 > _List all API that allow to programmatically retrieve and interact with Ontology data_<br />
 > 
@@ -337,6 +344,13 @@ Following a complete list of the application routing:
 > Environment: feature<br />
 > Type: `POST`
 
+### `metadata`
+> _Display a metadata page in YAML format_<br />
+>
+> URI: https://www.cropontology.org/ontos_stats<br />
+> Environment: YAML<br />
+> Type: `GET`
+
 ### `next-id`
 > _Get the next Ontology ID of a given `ontology_id`_<br />
 >
@@ -385,6 +399,13 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/ontology(?:/([^/]*)(?:/([^/]*)(?:/([^/]*))?)?)?<br />
 > Environment: web page<br />
 > Type: `HEAD`|`GET`
+
+### `ontos_stats`
+> _Generate statistics about all indexed data_<br />
+>
+> URI: https://www.cropontology.org/ontos_stats<br />
+> Environment: JSON<br />
+> Type: `GET`
 
 ### `primary`
 > _Set a given term IDs to primary_<br />
