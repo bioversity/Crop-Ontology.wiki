@@ -140,3 +140,10 @@ Following a complete list of the application routing:
 > Environment: JSON<br />
 > Type: `GET`
 
+### `edit_profile`
+> _Edit a user profile_<br />
+> 
+> URI: https://www.cropontology.org/edit_profile<br />
+> Environment: feature<br />
+> Type: `POST`<br />
+> Usage: internal
