@@ -62,3 +62,11 @@
 > Environment: feature<br />
 > Type: `GET`<br />
 > Usage: internal
+
+### `attribute-upload-url`
+> _Generate an upload URL_<br />
+> 
+> URI: https://www.cropontology.org/attribute-upload-url<br />
+> Environment: web page<br />
+> Type: `GET`<br />
+> Usage: internal
