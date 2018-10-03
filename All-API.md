@@ -343,3 +343,59 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/obo-to-json<br />
 > Environment: web page<br />
 > Type: ``
+
+### `obo-upload-url`
+> Display the URL to upload an OBO file_<br />
+>
+> URI: https://www.cropontology.org/obo-upload-url<br />
+> Environment: feature<br />
+> Type: `GET`
+
+### `obo-upload`
+> _Upload an OBO file_<br />
+>
+> URI: https://www.cropontology.org/obo-upload<br />
+> Environment: feature<br />
+> Type: `POST`
+
+### `obo/([^/]*)`
+> _Prompt to download an OBO file of a given Ontology ID_<br />
+>
+> URI: https://www.cropontology.org/obo/([^/]*)<br />
+> Environment: feature<br />
+> Type: `GET`
+
+### `ontologies`
+> _Get all Ontologies ordered by name ASC_<br />
+>
+> URI: https://www.cropontology.org/ontologies<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `ontology(?:/([^/]*)(?:/([^/]*)(?:/([^/]*))?)?)?`
+> _Display an Ontology page_<br />
+>
+> URI: https://www.cropontology.org/ontology(?:/([^/]*)(?:/([^/]*)(?:/([^/]*))?)?)?<br />
+> Environment: web page<br />
+> Type: `HEAD`|`GET`
+
+### `primary`
+> _Set a given term IDs to primary_<br />
+>
+> URI: https://www.cropontology.org/primary<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `rdf/([^/]*)`
+> _Display the RDF version of a given term ID_<br />
+>
+> URI: https://www.cropontology.org/rdf/([^/]*)<br />
+> Environment: RDF<br />
+> Type: `GET`
+
+### `rdf/([^/]*)/(.*)`
+> _Redirect to `/rdf/term ID`_<br />
+>
+> URI: https://www.cropontology.org/rdf/([^/]*)/(.*)<br />
+> Environment: feature<br />
+> Type: `GET`
