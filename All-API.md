@@ -132,3 +132,11 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/delete-ontology<br />
 > Environment: feature<br />
 > Type: `POST`
+
+### `dump`
+> _Get all term in a given `offset`_<br />
+> 
+> URI: https://www.cropontology.org/dump<br />
+> Environment: JSON<br />
+> Type: `GET`
+
