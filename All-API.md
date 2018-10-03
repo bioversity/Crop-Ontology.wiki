@@ -119,7 +119,16 @@ Following a complete list of the application routing:
 
 ### `delete_user`
 > _Delete a given `userId`_<br />
+> _**Note: only admin can delete users**_<br />
 > 
 > URI: https://www.cropontology.org/delete_user<br />
-> Environment: web page<br />
+> Environment: feature<br />
+> Type: `POST`
+
+### `delete-ontology`
+> _Delete a given `ontologyId`_<br />
+> _**Note: only admin can delete Ontologies**_<br />
+> 
+> URI: https://www.cropontology.org/delete-ontology<br />
+> Environment: feature<br />
 > Type: `POST`
