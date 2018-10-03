@@ -224,3 +224,38 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/get-comments-onto<br />
 > Environment: JSON<br />
 > Type: `GET`
+
+### `get-comments`
+> _Get all comments on a given `termId`_<br />
+>
+> URI: https://www.cropontology.org/get-comments<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-ontologies`
+> _Get all Ontologies_<br />
+>
+> URI: https://www.cropontology.org/get-ontologies<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-ontology-id`
+> _Get the Ontology ID of a given Ontology name_<br />
+>
+> URI: https://www.cropontology.org/get-ontology-id<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-ontology-roots/([^/]*)`
+> _Get all Ontology root data of a given Ontology ID_<br />
+>
+> URI: https://www.cropontology.org/get-ontology-roots/([^/]*)<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-ontology/([^/]*)`
+> _Get all Ontology data of a given Ontology ID_<br />
+>
+> URI: https://www.cropontology.org/get-ontology/([^/]*)<br />
+> Environment: JSON<br />
+> Type: `GET`
