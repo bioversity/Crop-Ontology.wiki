@@ -147,3 +147,59 @@ Following a complete list of the application routing:
 > Environment: feature<br />
 > Type: `POST`<br />
 > Usage: internal
+
+### `edit-ontology`
+> _Edit an Ontology_<br />
+> 
+> URI: https://www.cropontology.org/edit-ontology<br />
+> Environment: web page<br />
+> Type: `GET`|`POST`
+
+### `edit-profile`
+> _Save user profile data_<br />
+> 
+> URI: https://www.cropontology.org/edit-profile<br />
+> Environment: feature<br />
+> Type: `POST`
+
+### `excel-template-upload`
+> _Upload data using an Excel template_<br />
+> 
+> URI: https://www.cropontology.org/excel-template-upload<br />
+> Environment: web page<br />
+> Type: `GET`|`POST`
+
+### `excel-upload-url`
+> _Generate an URL to upload data with an Excel template_<br />
+> 
+> URI: https://www.cropontology.org/excel-upload-url<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `feedback`
+> _Display an interactive page to share feedback_<br />
+> 
+> URI: https://www.cropontology.org/feedback<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `forgot-password`
+> _Display a form page to reset password_<br />
+> 
+> URI: https://www.cropontology.org/forgot-password<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `get-attributes/(.*)`
+> _Display all attributes of a given `termId`_<br />
+> 
+> URI: https://www.cropontology.org/get-attributes/(.*)<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-attributes/([^/]*)/jsonrdf`
+> _Display all attributes of a given `termId` in JSON+RDF schema_<br />
+> 
+> URI: https://www.cropontology.org/get-attributes/([^/]*)/jsonrdf<br />
+> Environment: JSON<br />
+> Type: `GET`
