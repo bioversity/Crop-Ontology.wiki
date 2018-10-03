@@ -383,7 +383,7 @@ Following a complete list of the application routing:
 > _Set a given term IDs to primary_<br />
 >
 > URI: https://www.cropontology.org/primary<br />
-> Environment: web page<br />
+> Environment: feature<br />
 > Type: `GET`
 
 ### `rdf/([^/]*)`
@@ -399,3 +399,24 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/rdf/([^/]*)/(.*)<br />
 > Environment: feature<br />
 > Type: `GET`
+
+### `rebuild-search-index`
+> _Rebuild a search index_<br />
+>
+> URI: https://www.cropontology.org/rebuild-search-index<br />
+> Environment: feature<br />
+> Type: `GET`
+
+### `register`
+> _Register an user_<br />
+>
+> URI: https://www.cropontology.org/register<br />
+> Environment: feature<br />
+> Type: `POST`
+
+### `remove-attribute`
+> _Remove an attribute from an Ontology_<br />
+>
+> URI: https://www.cropontology.org/remove-attribute<br />
+> Environment: web page<br />
+> Type: `POST`
