@@ -420,3 +420,11 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/remove-attribute<br />
 > Environment: web page<br />
 > Type: `POST`
+
+### `report`
+> _GET: Prompt to download a CSV file of a given Ontology ID<br />POST: Display all given Ontology ID as HTML table_<br />
+>
+> URI: https://www.cropontology.org/report<br />
+> Environment: feature|web page<br />
+> Type: `GET`|`POST`
+
