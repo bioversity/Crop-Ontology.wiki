@@ -47,3 +47,18 @@
 > URI: https://www.cropontology.org/agtrials<br />
 > Environment: web page<br />
 > Type: `GET`
+
+### `api`
+> _List all API that allow to programmatically retrieve and interact with Ontology data_<br />
+> 
+> URI: https://www.cropontology.org/api<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `attribute-redirect`
+> _Redirect to previous page with a message_<br />
+> 
+> URI: https://www.cropontology.org/attribute-redirect<br />
+> Environment: feature<br />
+> Type: `GET`<br />
+> Usage: internal
