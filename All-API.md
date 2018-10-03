@@ -116,3 +116,10 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/default-list<br />
 > Environment: interactive JSON<br />
 > Type: `GET`
+
+### `delete_user`
+> _Delete a given `userId`_<br />
+> 
+> URI: https://www.cropontology.org/delete_user<br />
+> Environment: web page<br />
+> Type: `POST`
