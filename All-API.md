@@ -443,7 +443,7 @@ Following a complete list of the application routing:
 > Type: `GET`
 
 ### `serve`
-> _Display the N-Triples version of the Ontology by a given `blob-key`_<br />
+> _Display the OBO (plain/text) version of the Ontology by a given `blob-key`_<br />
 >
 > URI: https://www.cropontology.org/serve<br />
 > Environment: feature<br />
