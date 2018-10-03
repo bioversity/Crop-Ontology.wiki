@@ -323,3 +323,23 @@ Following a complete list of the application routing:
 > Environment: JSON<br />
 > Type: `GET`
 
+### `memcache-clear`
+> _Clear the memcache_<br />
+>
+> URI: https://www.cropontology.org/memcache-clear<br />
+> Environment: feature<br />
+> Type: `POST`
+
+### `next-id`
+> _Get the next Ontology ID of a given `ontology_id`_<br />
+>
+> URI: https://www.cropontology.org/next-id<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `obo-to-json`
+> NOT AVAILABLE FOR THIS VERSION<br />
+>
+> URI: https://www.cropontology.org/obo-to-json<br />
+> Environment: web page<br />
+> Type: ``
