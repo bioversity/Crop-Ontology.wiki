@@ -72,3 +72,18 @@ Following a complete list of the application routing:
 > Environment: web page<br />
 > Type: `GET`<br />
 > Usage: internal
+
+### `attribute-upload`
+> _Internal endpoint to upload Ontologies_<br />
+> 
+> URI: https://www.cropontology.org/attribute-upload<br />
+> Environment: web page<br />
+> Type: `POST`<br />
+> Usage: internal
+
+### `backup`
+> _List all collected data for a given "kind"_<br />
+> 
+> URI: https://www.cropontology.org/backup?kind= [`ontology`, `term`, etc...]<br />
+> Environment: interactive JSON<br />
+> Type: `GET`
