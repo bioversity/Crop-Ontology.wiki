@@ -280,3 +280,32 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/get-terms-by-property<br />
 > Environment: JSON<br />
 > Type: `GET`
+
+### `help`
+> _Display a help page_<br />
+>
+> URI: https://www.cropontology.org/help<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `httpget`
+> NOT AVAILABLE FOR THIS VERSION<br />
+>
+> URI: https://www.cropontology.org/httpget<br />
+> Environment: web page<br />
+> Type: ``
+
+### `ibfieldbook`
+> _Get all terms filtered by `ibfieldbook`_<br />
+>
+> URI: https://www.cropontology.org/ibfieldbook<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `latest`
+> _Display all latest inserted terms_<br />
+>
+> URI: https://www.cropontology.org/latest<br />
+> Environment: GET: JSON - POST: feature<br />
+> Type: `GET`|`POST`
+
