@@ -102,3 +102,10 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/csv-download<br />
 > Environment: web page<br />
 > Type: `POST`
+
+### `curruser-ontologies`
+> _Report all Ontologies related to the current user or to a given `user_key`._<br />
+> 
+> URI: https://www.cropontology.org/curruser-ontologies<br />
+> Environment: JSON<br />
+> Type: `GET`
