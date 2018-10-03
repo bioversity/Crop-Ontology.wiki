@@ -1,4 +1,4 @@
-# `/activate_user`
+### `activate_user`
 > _User activation link_<br />
 > _**Note: only admin can activate users**_<br />
 > 
@@ -6,42 +6,42 @@
 > Environment: web page<br />
 > Type: `GET`
 
-# `/add-attribute`
+### `add-attribute`
 > _Add an attribute to a specific Ontology term_<br />
 > 
 > URI: https://www.cropontology.org/add-attribute<br />
 > Environment: form<br />
 > Type: `POST`
 
-# `/add-comment`
+### `add-comment`
 > _Add a comment to an Ontology_<br />
 > 
 > URI: https://www.cropontology.org/add-comment<br />
 > Environment: form<br />
 > Type: `POST`
 
-# `/add-ontology`
+### `add-ontology`
 > _Add an Ontology_<br />
 > 
 > URI: https://www.cropontology.org/add-ontology<br />
 > Environment: web page<br />
 > Type: ``
 
-# `/add-parent`
-> NOT AVAILABLE AT THIS VERSION<br />
+### `add-parent`
+> NOT AVAILABLE FOR THIS VERSION<br />
 > 
 > URI: https://www.cropontology.org/add-parent<br />
 > Environment: <br />
 > Type: `GET`
 
-# `/admin`
-> NOT AVAILABLE AT THIS VERSION<br />
+### `admin`
+> NOT AVAILABLE FOR THIS VERSION<br />
 > 
 > URI: https://www.cropontology.org/admin<br />
 > Environment: web page<br />
 > Type: `GET`
 
-# `/agtrials`
+### `agtrials`
 > _List all agronomic trials_<br />
 > 
 > URI: https://www.cropontology.org/agtrials<br />
