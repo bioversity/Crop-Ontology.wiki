@@ -309,3 +309,17 @@ Following a complete list of the application routing:
 > Environment: GET: JSON - POST: feature<br />
 > Type: `GET`|`POST`
 
+### `login`
+> _GET: display logged user data<br />POST: login a user_<br />
+>
+> URI: https://www.cropontology.org/login<br />
+> Environment: web page<br />
+> Type: `GET`|`POST`
+
+### `logout`
+> _Log-out a current logged user_<br />
+>
+> URI: https://www.cropontology.org/logout<br />
+> Environment: JSON<br />
+> Type: `GET`
+
