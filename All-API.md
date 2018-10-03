@@ -456,3 +456,17 @@ Following a complete list of the application routing:
 > Environment: web page<br />
 > Type: `HEAD`|`GET`
 
+### `terms/([^/]*)/(.*)`
+> _Permalink: Jump to term description of a given term ID and description_<br />
+>
+> URI: https://www.cropontology.org/terms/([^/]*)/(.*)<br />
+> Environment: web page<br />
+> Type: `GET`
+
+### `user-ontologies`
+> _Get all uploaded Ontologies by a given `userid`_<br />
+>
+> URI: https://www.cropontology.org/user-ontologies<br />
+> Environment: JSON<br />
+> Type: `GET`
+
