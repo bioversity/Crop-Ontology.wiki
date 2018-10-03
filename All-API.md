@@ -95,3 +95,10 @@ Following a complete list of the application routing:
 > Environment: feature<br />
 > Type: `POST`<br />
 > Usage: internal
+
+### `csv-download`
+> _Convert and prompt to download a given `csvString`_<br />
+> 
+> URI: https://www.cropontology.org/csv-download<br />
+> Environment: web page<br />
+> Type: `POST`
