@@ -281,6 +281,13 @@ Following a complete list of the application routing:
 > Environment: JSON<br />
 > Type: `GET`
 
+### `get-variables`
+> _Get all variables of a given Ontology ID_<br />
+>
+> URI: https://www.cropontology.org/video-tutorials<br />
+> Environment: JSON<br />
+> Type: `GET`
+
 ### `help`
 > _Display a help page_<br />
 >
@@ -489,4 +496,11 @@ Following a complete list of the application routing:
 >
 > URI: https://www.cropontology.org/users/([a-zA-Z0-9_]+)<br />
 > Environment: JSON<br />
+> Type: `GET`
+
+### `video-tutorials`
+> _Display a page with all video-tutorials_<br />
+>
+> URI: https://www.cropontology.org/video-tutorials<br />
+> Environment: web page<br />
 > Type: `GET`
