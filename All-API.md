@@ -217,3 +217,10 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/get-children/(.*)<br />
 > Environment: JSON<br />
 > Type: `GET`
+
+### `get-comments-onto`
+> _Get all the comments published on a given Ontology ID_<br />
+> 
+> URI: https://www.cropontology.org/get-comments-onto<br />
+> Environment: JSON<br />
+> Type: `GET`
