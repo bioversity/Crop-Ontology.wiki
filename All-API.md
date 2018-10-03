@@ -259,3 +259,24 @@ Following a complete list of the application routing:
 > URI: https://www.cropontology.org/get-ontology/([^/]*)<br />
 > Environment: JSON<br />
 > Type: `GET`
+
+### `get-term-parents/(.*)`
+> _Get all term relations of a given term ID_<br />
+>
+> URI: https://www.cropontology.org/get-term-parents/(.*)<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-term`
+> _Get all term data of a given term ID_<br />
+>
+> URI: https://www.cropontology.org/get-term<br />
+> Environment: JSON<br />
+> Type: `GET`
+
+### `get-terms-by-property`
+> _Get all terms with a given `property`_<br />
+>
+> URI: https://www.cropontology.org/get-terms-by-property<br />
+> Environment: JSON<br />
+> Type: `GET`
