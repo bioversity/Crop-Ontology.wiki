@@ -15,7 +15,7 @@ If you have Java v.8, please follow [these repository](https://github.com/gubi/G
 # New interface
 <img align="right" height="400" src="https://raw.githubusercontent.com/bioversity/Crop-Ontology/new_interface/preview.png" />
 
-This branch introduces a new paradigm in which the logic and the frontend are separated contexts, so the API and the GUI can also be run in different environments.
+This branch introduces a new paradigm in which the logic and the frontend are separated contexts, so the API and the GUI can also run in different environments.
 
 The interface is a stand-alone app that interact with the API remotely, both are compatible each other and can be managed separately.
 
