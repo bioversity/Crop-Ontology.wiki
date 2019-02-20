@@ -19,4 +19,4 @@ This branch introduces a new paradigm in which the logic and the frontend are se
 
 The interface is a stand-alone app that interact with the API remotely, both are compatible each other and can be managed separately.
 
-If you want to edit the interface, please follow the [installation/edit](../New-interface:-installation-edit) section.
+If you want to edit the interface, please follow the [installation/edit](https://github.com/bioversity/Crop-Ontology/wiki/New-interface:-installation-edit) section.
